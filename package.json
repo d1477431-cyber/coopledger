@@ -7,7 +7,7 @@
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.2",
     "@testing-library/user-event": "^13.5.0",
-    "ethers": "^6.16.0",
+    "ethers": "^6.17.0",
     "firebase": "^12.12.1",
     "jspdf": "^3.0.4",
     "jspdf-autotable": "^5.0.7",
